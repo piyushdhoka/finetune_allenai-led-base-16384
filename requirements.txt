@@ -1,0 +1,8 @@
+torch
+transformers[torch]
+datasets
+evaluate
+rouge-score
+jupyter
+jupyterlab
+accelerate
